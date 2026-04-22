@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sayaç</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "on-primary-fixed": "#000000",
+                "primary-container": "#9396ff",
+                "on-tertiary": "#ffeef4",
+                "primary-dim": "#3939c7",
+                "background": "#f4f6ff",
+                "surface": "#f4f6ff",
+                "error-container": "#f74b6d",
+                "outline-variant": "#a2adc4",
+                "on-surface": "#242f41",
+                "inverse-on-surface": "#929db4",
+                "secondary-fixed-dim": "#ceb9ff",
+                "surface-dim": "#c3d5f8",
+                "outline": "#6c778c",
+                "on-primary-container": "#0a0081",
+                "secondary": "#6a37d4",
+                "surface-variant": "#cdddfe",
+                "primary-fixed": "#9396ff",
+                "surface-container-lowest": "#ffffff",
+                "primary-fixed-dim": "#8387ff",
+                "surface-container": "#dee8ff",
+                "on-tertiary-fixed-variant": "#6e1354",
+                "surface-tint": "#4647d3",
+                "tertiary-fixed": "#ff8ed2",
+                "surface-container-low": "#ecf1ff",
+                "on-primary": "#f4f1ff",
+                "tertiary-container": "#ff8ed2",
+                "surface-container-high": "#d5e3ff",
+                "on-secondary-fixed-variant": "#5f28c8",
+                "tertiary-fixed-dim": "#ef81c4",
+                "secondary-dim": "#5e26c7",
+                "on-tertiary-container": "#63054a",
+                "inverse-primary": "#8083ff",
+                "surface-bright": "#f4f6ff",
+                "surface-container-highest": "#cdddfe",
+                "on-error-container": "#510017",
+                "on-surface-variant": "#515c70",
+                "secondary-container": "#dac9ff",
+                "on-secondary-fixed": "#40009b",
+                "on-primary-fixed-variant": "#0e009d",
+                "inverse-surface": "#040e1f",
+                "on-error": "#ffefef",
+                "on-secondary": "#f8f0ff",
+                "secondary-fixed": "#dac9ff",
+                "on-background": "#242f41",
+                "on-secondary-container": "#5517bf",
+                "error": "#b41340",
+                "on-tertiary-fixed": "#3b002b",
+                "primary": "#4647d3",
+                "tertiary": "#963776",
+                "error-dim": "#a70138",
+                "tertiary-dim": "#882a69"
+        },
+        "borderRadius": {
+                "DEFAULT": "1rem",
+                "lg": "2rem",
+                "xl": "3rem",
+                "full": "9999px"
+        },
+        "spacing": {},
+        "fontFamily": {
+                "headline": [
+                        "Space Grotesk"
+                ],
+                "display": [
+                        "Space Grotesk"
+                ],
+                "body": [
+                        "Inter"
+                ],
+                "label": [
+                        "Inter"
+                ]
+        },
+        "fontSize": {}
+},
+    },
+  }
+</script>
+<style>
+  body {
+    font-family: 'Inter', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col pt-20 pb-32">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-50/70 dark:bg-slate-950/70 backdrop-blur-2xl no-border bg-slate-100/50 dark:bg-slate-900/50 shadow-none flex justify-between items-center w-full px-8 h-20">
+<div class="text-2xl font-black text-indigo-600 dark:text-indigo-400 font-['Space_Grotesk'] font-bold tracking-tight">TALLY</div>
+<div class="hidden"></div>
+<div class="flex gap-4">
+<button class="text-indigo-600 dark:text-indigo-400 hover:opacity-80 transition-opacity active:scale-95 transition-all duration-200">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col justify-center items-center px-6 gap-12">
+<!-- Counter Module -->
+<div class="bg-surface-container-highest rounded-lg p-8 w-full max-w-sm flex flex-col shadow-[0_12px_40px_rgba(36,47,65,0.06)] relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-primary-container/10 pointer-events-none"></div>
+<div class="flex items-center justify-between z-10">
+<h2 class="font-display text-[4rem] font-bold text-on-surface leading-none -ml-2 tracking-[-0.02em]">42</h2>
+<div class="flex flex-col gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-dim text-on-primary rounded-xl p-4 flex items-center justify-center active:scale-[0.96] transition-transform shadow-[0_12px_40px_rgba(36,47,65,0.06)]">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+<button class="bg-secondary-container text-on-secondary-container rounded-xl p-4 flex items-center justify-center active:scale-[0.96] transition-transform">
+<span class="material-symbols-outlined text-3xl">remove</span>
+</button>
+</div>
+</div>
+<div class="mt-8 flex justify-between items-center z-10">
+<span class="font-label text-sm uppercase tracking-[0.05em] text-on-surface-variant font-medium">Su İçme Hedefi</span>
+<button class="text-outline hover:text-on-surface transition-colors active:scale-95">
+<span class="material-symbols-outlined">refresh</span>
+</button>
+</div>
+</div>
+<!-- Quick History Card -->
+<div class="bg-surface-container-low rounded-lg p-6 w-full max-w-sm flex items-center justify-between shadow-[0_12px_40px_rgba(36,47,65,0.06)] active:scale-[0.98] transition-transform cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="bg-surface-container-high text-primary rounded-full p-3">
+<span class="material-symbols-outlined">history</span>
+</div>
+<div>
+<h3 class="font-display text-lg font-bold text-on-surface">Son Kayıtlar</h3>
+<p class="font-body text-sm text-on-surface-variant">Bugün, 14:30</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-[3rem] bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl no-border shadow-[0_-1px_0_0_rgba(0,0,0,0.05)] dark:shadow-[0_-1px_0_0_rgba(255,255,255,0.05)] shadow-2xl dark:shadow-indigo-900/20 fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-8 pt-4 md:hidden">
+<button class="flex flex-col items-center justify-center bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-200 rounded-full px-6 py-2 scale-110 transition-transform active:scale-90 transition-transform duration-150 ease-out font-['Inter'] text-[11px] font-medium uppercase tracking-widest text-indigo-600 dark:text-indigo-400">
+<span class="material-symbols-outlined mb-1">add_circle</span>
+        Counter
+    </button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-6 py-2 hover:text-indigo-500 dark:hover:text-indigo-300 active:scale-90 transition-transform duration-150 ease-out font-['Inter'] text-[11px] font-medium uppercase tracking-widest text-indigo-600 dark:text-indigo-400">
+<span class="material-symbols-outlined mb-1">history</span>
+        History
+    </button>
+</nav>
+</body></html>

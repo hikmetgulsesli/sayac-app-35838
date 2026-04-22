@@ -1,0 +1,27 @@
+# Sayac-app-35838 — Urun Gereksinimleri Dokumani (PRD)
+
+## 1. Genel Bakis
+Sayac-app-35838, kullanicilarin sayisal degerleri artirma, azaltma ve sifirlama islemlerini gerceklestirebilecekleri interaktif bir web sayaci uygulamasidir. Uygulama tarayicida localStorage ile veri kaliciligi saglar. Son 10 degisiklik timestamp ile gosterilir. Karanlik ve acik tema destegi mevcuttur. Turkce arayuz ile yerel kullanicilara dogal ve akici bir deneyim sunar.
+
+## 2. Hedefler
+- Saya Artirma/Azaltma/Sifirlama
+- Degisiklik Gecmisi (Son 10)
+- Tema Degisimi (Karanlik/Acik)
+- Veri Kaliciligi (localStorage)
+- WCAG 2.1 AA Erisilebilirlik
+- Mobil Uyumluluk
+
+## 3. Tech Stack Detayi
+React 18, Vite, TypeScript, Tailwind CSS, Lucide React, Inter & Space Grotesk fonts.
+
+## 4. Fonksiyonel Gereksinimler
+- **Artir:** +1, "Arttır", Plus icon.
+- **Azalt:** -1, "Azalt", Minus icon.
+- **Sifirla:** 0, "Sifirla", RotateCcw icon.
+- **Gosterim:** Space Grotesk 96px, tam sayi.
+- **Gecmisi:** FIFO max 10, GG.AA.YYYY SS:DD:SN.
+
+## 6. UI/UX Design System (Playful)
+- **Acik Tema:** Bg #F0F4FF, Surface #FFFFFF, Primary #6366F1
+- **Karanlik Tema:** Bg #0F172A, Surface #1E293B, Primary #818CF8
+- **Typography:** Space Grotesk (Headings/Counter), Inter (Body/Buttons)

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sayaç</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&amp;family=Inter:wght@400..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#000000",
+                        "primary-container": "#9396ff",
+                        "on-tertiary": "#ffeef4",
+                        "primary-dim": "#3939c7",
+                        "background": "#f4f6ff",
+                        "surface": "#f4f6ff",
+                        "error-container": "#f74b6d",
+                        "outline-variant": "#a2adc4",
+                        "on-surface": "#242f41",
+                        "inverse-on-surface": "#929db4",
+                        "secondary-fixed-dim": "#ceb9ff",
+                        "surface-dim": "#c3d5f8",
+                        "outline": "#6c778c",
+                        "on-primary-container": "#0a0081",
+                        "secondary": "#6a37d4",
+                        "surface-variant": "#cdddfe",
+                        "primary-fixed": "#9396ff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#8387ff",
+                        "surface-container": "#dee8ff",
+                        "on-tertiary-fixed-variant": "#6e1354",
+                        "surface-tint": "#4647d3",
+                        "tertiary-fixed": "#ff8ed2",
+                        "surface-container-low": "#ecf1ff",
+                        "on-primary": "#f4f1ff",
+                        "tertiary-container": "#ff8ed2",
+                        "surface-container-high": "#d5e3ff",
+                        "on-secondary-fixed-variant": "#5f28c8",
+                        "tertiary-fixed-dim": "#ef81c4",
+                        "secondary-dim": "#5e26c7",
+                        "on-tertiary-container": "#63054a",
+                        "inverse-primary": "#8083ff",
+                        "surface-bright": "#f4f6ff",
+                        "surface-container-highest": "#cdddfe",
+                        "on-error-container": "#510017",
+                        "on-surface-variant": "#515c70",
+                        "secondary-container": "#dac9ff",
+                        "on-secondary-fixed": "#40009b",
+                        "on-primary-fixed-variant": "#0e009d",
+                        "inverse-surface": "#040e1f",
+                        "on-error": "#ffefef",
+                        "on-secondary": "#f8f0ff",
+                        "secondary-fixed": "#dac9ff",
+                        "on-background": "#242f41",
+                        "on-secondary-container": "#5517bf",
+                        "error": "#b41340",
+                        "on-tertiary-fixed": "#3b002b",
+                        "primary": "#4647d3",
+                        "tertiary": "#963776",
+                        "error-dim": "#a70138",
+                        "tertiary-dim": "#882a69"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk", "sans-serif"],
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0F172A;
+            color: #F1F5F9;
+        }
+        .display-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center relative overflow-hidden">
+<!-- Ambient Glow Effects -->
+<div class="absolute top-1/4 left-1/4 w-96 h-96 bg-primary opacity-20 blur-[120px] rounded-full pointer-events-none"></div>
+<div class="absolute bottom-1/4 right-1/4 w-[32rem] h-[32rem] bg-secondary opacity-10 blur-[150px] rounded-full pointer-events-none"></div>
+<!-- TopAppBar JSON Logic -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center w-full px-8 h-20 bg-slate-50/70 dark:bg-slate-950/70 backdrop-blur-2xl no-border bg-slate-100/50 dark:bg-slate-900/50 shadow-none">
+<div class="text-2xl font-black text-indigo-600 dark:text-indigo-400 font-['Space_Grotesk'] tracking-tight">TALLY</div>
+<button class="text-indigo-600 dark:text-indigo-400 hover:opacity-80 transition-opacity active:scale-95 transition-all duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dark_mode</span>
+</button>
+</header>
+<!-- Main Counter Canvas -->
+<main class="flex-1 w-full flex items-center justify-center p-8 z-10 mt-20 mb-24">
+<div class="relative w-full max-w-2xl">
+<!-- Glass Card Container -->
+<div class="bg-[#1E293B] bg-opacity-80 backdrop-blur-2xl rounded-[3rem] p-12 shadow-[0_32px_64px_-12px_rgba(0,0,0,0.5)] border border-slate-700/50 flex items-center justify-between">
+<!-- Number Display Asymmetrical Left -->
+<div class="display-font text-[10rem] font-bold tracking-tighter leading-none text-transparent bg-clip-text bg-gradient-to-b from-primary-container to-primary drop-shadow-[0_0_24px_rgba(70,71,211,0.4)]">
+                    42
+                </div>
+<!-- Controls Stack Asymmetrical Right -->
+<div class="flex flex-col gap-6 items-center pr-4">
+<button class="w-20 h-20 rounded-full bg-gradient-to-tr from-primary to-primary-dim shadow-[0_12px_40px_6px_rgba(70,71,211,0.3)] flex items-center justify-center hover:brightness-110 active:scale-90 transition-all duration-200 group">
+<span class="material-symbols-outlined text-4xl text-on-primary font-bold group-active:scale-90 transition-transform">add</span>
+</button>
+<button class="w-16 h-16 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center hover:bg-secondary hover:text-white active:scale-90 transition-all duration-200 shadow-[0_8px_24px_rgba(106,55,212,0.2)]">
+<span class="material-symbols-outlined text-3xl font-medium">remove</span>
+</button>
+<button class="mt-4 flex items-center gap-2 px-6 py-3 rounded-full bg-[#0F172A] border border-slate-700/50 text-slate-300 hover:bg-slate-800 active:scale-95 transition-all duration-200 text-sm font-medium tracking-wide uppercase">
+<span class="material-symbols-outlined text-lg">refresh</span>
+                        Sıfırla
+                    </button>
+</div>
+</div>
+<!-- Contextual Chip -->
+<div class="absolute -top-4 left-12 bg-tertiary text-on-tertiary px-6 py-2 rounded-full font-label text-sm font-medium tracking-wider uppercase shadow-[0_8px_24px_rgba(150,55,118,0.4)] border border-tertiary-dim border-opacity-50">
+                Mevcut Sayaç
+            </div>
+</div>
+</main>
+<!-- BottomNavBar JSON Logic -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-8 pt-4 fixed bottom-0 w-full z-50 rounded-t-[3rem] bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl no-border shadow-[0_-1px_0_0_rgba(0,0,0,0.05)] dark:shadow-[0_-1px_0_0_rgba(255,255,255,0.05)] shadow-2xl dark:shadow-indigo-900/20 md:hidden">
+<button class="flex flex-col items-center justify-center bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-200 rounded-full px-6 py-2 scale-110 transition-transform hover:text-indigo-500 dark:hover:text-indigo-300 active:scale-90 transition-transform duration-150 ease-out">
+<span class="material-symbols-outlined mb-1 text-2xl" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest">Counter</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-6 py-2 hover:text-indigo-500 dark:hover:text-indigo-300 active:scale-90 transition-transform duration-150 ease-out">
+<span class="material-symbols-outlined mb-1 text-2xl">history</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest">History</span>
+</button>
+</nav>
+</body></html>
